@@ -1,0 +1,20 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Cachés de Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Modelos y descargas locales de Hugging Face / Transformers
+/models/
+/hf_cache/
+.cache/
+
+# Archivos temporales o de datos pesados no requeridos
+*.bin
+*.safetensors
+*.pth
+*.onnx
