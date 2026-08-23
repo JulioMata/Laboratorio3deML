@@ -1,0 +1,10 @@
+Modelo,Estado,Pregunta,Respuesta,Score QA,Similitud Coseno,Tiempo (ms)
+PlanTL-GOB-ES/roberta-base-bne-sqac,"ERROR: PlanTL-GOB-ES/roberta-base-bne-sqac is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`",,,,,
+Recognai/bert-base-spanish-wwm-cased-xquad,"ERROR: Recognai/bert-base-spanish-wwm-cased-xquad is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`",,,,,
+mrm8488/bert-base-spanish-wwm-cased-finetuned-spa-squad2-es,OK,En que fecha se fundo la Universidad de El Salvador?,16 de febrero de 1841,0.9827,0.7616814374923706,372.3159000001033
+mrm8488/bert-base-spanish-wwm-cased-finetuned-spa-squad2-es,OK,Quienes impulsaron la fundacion de la UES?,presidente juan jose canas y el presbitero crisanto salazar,0.5731,0.5882408618927002,300.3390000012587
+mrm8488/bert-base-spanish-wwm-cased-finetuned-spa-squad2-es,OK,Que programas academicos se ofrecian al inicio?,"derecho, medicina y teologia",0.8808,0.4191904366016388,442.59210000018356
+mrm8488/bert-base-spanish-wwm-cased-finetuned-spa-squad2-es,OK,Que papel tuvo la UES durante la dictadura de Maximiliano Hernandez Martinez?,foco de oposicion y resistencia estudiantil,0.1718,0.5905081033706665,530.0831999993534
+mrm8488/bert-base-spanish-wwm-cased-finetuned-spa-squad2-es,OK,En que decada ocurrio esa dictadura?,1930,0.4275,0.28360453248023987,373.51049999779207
